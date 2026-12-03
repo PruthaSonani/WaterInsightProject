@@ -1,0 +1,13 @@
+# WaterInsight – Python 3.11 (all packages below publish Windows 64-bit wheels for Python 3.11)
+# The model in models/best_model.joblib was trained with exactly these versions.
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+scikit-learn==1.5.2
+joblib==1.4.2
+pyarrow==17.0.0
+streamlit==1.40.2
+plotly==5.24.1
+matplotlib==3.9.2
+seaborn==0.13.2
+ipykernel==6.29.5

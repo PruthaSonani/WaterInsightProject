@@ -1,0 +1,17 @@
+{
+  "interval_80": {
+    "lower_factor": 0.644351191312415,
+    "upper_factor": 1.5071127398148,
+    "nominal_coverage": 0.8,
+    "test_coverage": 0.6991525423728814,
+    "calibration_method": "10th and 90th percentiles of grouped 5-fold out-of-fold log residuals from development cities",
+    "calibration_cities": 59,
+    "calibration_rows": 5064,
+    "held_out_test_cities": 15,
+    "held_out_test_rows": 1416
+  },
+  "annual_total_median_abs_error_pct": 32.471383209825866,
+  "cv_mae_mean": 87.11306582203291,
+  "cv_mae_std": 27.825528511805558,
+  "per_city_offset_share": 0.5993024966240301
+}

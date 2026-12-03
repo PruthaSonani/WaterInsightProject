@@ -1,0 +1,131 @@
+{
+  "model_name": "Gradient Boosting (HistGradientBoostingRegressor, monotone: +temperature, -rainfall)",
+  "approach": "A – per-capita use from weather and season; total = per-capita x population",
+  "target": "log(residential litres per person per day)",
+  "target_column": "log_lpcd",
+  "raw_inputs": [
+    "population",
+    "households",
+    "month",
+    "temp_mean_c",
+    "precip_mm"
+  ],
+  "model_features": [
+    "temp_mean_c",
+    "precip_mm",
+    "month_sin",
+    "month_cos"
+  ],
+  "hyperparameters": {
+    "l2_regularization": 1.0,
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 300,
+    "monotonic_cst": [
+      1,
+      -1,
+      0,
+      0
+    ],
+    "random_state": 42
+  },
+  "training_data": {
+    "rows": 6480,
+    "cities": 74,
+    "states": 29,
+    "period": "2010-01 to 2017-12"
+  },
+  "input_definitions": {
+    "population": "residents of the area",
+    "households": "occupied households",
+    "month": "calendar month 1-12",
+    "temp_mean_c": "monthly MEAN air temperature (°C), average of all days and nights",
+    "precip_mm": "monthly TOTAL rainfall/precipitation (mm)"
+  },
+  "february_days": 28,
+  "supported_ranges": {
+    "population": {
+      "min": 2783.0,
+      "max": 1564042.0,
+      "abs_min": 2739.0,
+      "abs_max": 1592930.0
+    },
+    "households": {
+      "min": 1330.0,
+      "max": 580017.0,
+      "abs_min": 1240.0,
+      "abs_max": 591280.0
+    },
+    "avg_household_size": {
+      "min": 2.0924812030075186,
+      "max": 3.826793147131568,
+      "abs_min": 2.011502516175413,
+      "abs_max": 3.993077664038138
+    },
+    "temp_mean_c": {
+      "min": -10.6142,
+      "max": 31.2421,
+      "abs_min": -20.83,
+      "abs_max": 35.13
+    },
+    "precip_mm": {
+      "min": 0.0,
+      "max": 239.3368,
+      "abs_min": 0.0,
+      "abs_max": 509.33
+    }
+  },
+  "prediction_interval_80": {
+    "lower_factor": 0.644351191312415,
+    "upper_factor": 1.5071127398148,
+    "nominal_coverage": 0.8,
+    "test_coverage": 0.6991525423728814,
+    "calibration_method": "10th and 90th percentiles of grouped 5-fold out-of-fold log residuals from development cities",
+    "calibration_cities": 59,
+    "calibration_rows": 5064,
+    "held_out_test_cities": 15,
+    "held_out_test_rows": 1416
+  },
+  "metrics": {
+    "grouped_cv": {
+      "MAE": 86.94209787617253,
+      "RMSE": 161.4029451100996,
+      "R2": 0.2132527500530366
+    },
+    "unseen_cities": {
+      "MAE": 121.82396046898933,
+      "MSE": 34233.495501713725,
+      "RMSE": 185.02295939075705,
+      "R2": 0.2368227725566086,
+      "MAPE_pct": 30.42786740978642,
+      "Volume_MAE_m3": 566200.4626590293,
+      "Volume_RMSE_m3": 1030991.1120951874,
+      "Volume_R2": 0.6843802230612841,
+      "Volume_MdAPE_pct": 26.86503301651483
+    },
+    "baseline_unseen_cities": {
+      "MAE": 134.92282212647808,
+      "RMSE": 213.21828604770744,
+      "R2": -0.0134983655218503,
+      "Volume_MAE_m3": 551034.9413566886,
+      "Volume_R2": 0.7053090361441704,
+      "Volume_MdAPE_pct": 28.054878975849952
+    },
+    "future_2016_2017": {
+      "MAE": 99.55844966210218,
+      "R2": 0.2146681462766184
+    },
+    "annual_total_median_abs_error_pct": 32.471383209825866
+  },
+  "training_environment": {
+    "python": "3.11.18",
+    "platform": "Linux-6.18.44-fc-v1045-x86_64-with-glibc2.39",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.5.2",
+    "joblib": "1.4.2"
+  },
+  "trained_on": "2026-12-01"
+}

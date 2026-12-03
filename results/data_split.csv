@@ -1,0 +1,75 @@
+USCensusID,city,set
+1600000US4804000,"Arlington, Texas",test
+1600000US0804000,"Aurora, Colorado",test
+1600000US3004975,"Belgrade, Montana",test
+1600000US0423620,"Flagstaff, Arizona",test
+1600000US2938000,"Kansas City, Missouri",test
+1600000US2240735,"Lafayette, Louisiana",test
+1600000US0640130,"Lancaster, California",test
+1600000US0643000,"Long Beach, California",test
+1600000US4848936,"Monahans, Texas",test
+1600000US0851745,"Montrose, Colorado",test
+1600000US3137000,"Omaha, Nebraska",test
+1600000US5667235,"Rock Springs, Wyoming",test
+1600000US4864472,"San Angelo, Texas",test
+1600000US3974118,"Springfield, Ohio",test
+1600000US0681554,"Vacaville, California",test
+1600000US4801000,"Abilene, Texas",train
+1600000US3501780,"Alamogordo, New Mexico",train
+1600000US3502000,"Albuquerque, New Mexico",train
+1600000US4202184,"Altoona, Pennsylvania",train
+1600000US4803000,"Amarillo, Texas",train
+1600000US2401600,"Annapolis, Maryland",train
+1600000US2302100,"Augusta, Maine",train
+1600000US4805000,"Austin, Texas",train
+1600000US2302795,"Bangor, Maine",train
+1600000US2706616,"Bloomington, Minnesota",train
+1600000US3008950,"Bozeman, Montana",train
+1600000US3712000,"Charlotte, North Carolina",train
+1600000US2913690,"Chillicothe, Missouri",train
+1600000US0614218,"Clovis, California",train
+1600000US4819000,"Dallas, Texas",train
+1600000US2622000,"Detroit, Michigan",train
+1600000US3719000,"Durham, North Carolina",train
+1600000US4824000,"El Paso, Texas",train
+1600000US3525800,"Farmington, New Mexico",train
+1600000US0827425,"Fort Collins, Colorado",train
+1600000US4827000,"Fort Worth, Texas",train
+1600000US1225175,"Gainesville, Florida",train
+1600000US4829000,"Garland, Texas",train
+1600000US3832060,"Grand Forks, North Dakota",train
+1600000US3119595,"Grand Island, Nebraska",train
+1600000US5633740,"Green River, Wyoming",train
+1600000US3728000,"Greensboro, North Carolina",train
+1600000US4833320,"Hereford, Texas",train
+1600000US2731040,"International Falls, Minnesota",train
+1600000US5540775,"La Crosse, Wisconsin",train
+1600000US2646000,"Lansing, Michigan",train
+1600000US4841464,"Laredo, Texas",train
+1600000US5548000,"Madison, Wisconsin",train
+1600000US1349756,"Marietta, Georgia",train
+1600000US4748000,"Memphis, Tennessee",train
+1600000US0454050,"Peoria, Arizona",train
+1600000US4260000,"Philadelphia, Pennsylvania",train
+1600000US0455000,"Phoenix, Arizona",train
+1600000US4649600,"Pierre, South Dakota",train
+1600000US4857980,"Plainview, Texas",train
+1600000US1664090,"Pocatello, Idaho",train
+1600000US4059850,"Ponca City, Oklahoma",train
+1600000US2959096,"Poplar Bluff, Missouri",train
+1600000US0862000,"Pueblo, Colorado",train
+1600000US2754880,"Rochester, Minnesota",train
+1600000US1765000,"Rockford, Illinois",train
+1600000US0669070,"Santa Barbara, California",train
+1600000US0669196,"Santa Maria, California",train
+1600000US0670098,"Santa Rosa, California",train
+1600000US4867496,"Sherman, Texas",train
+1600000US4659020,"Sioux Falls, South Dakota",train
+1600000US4660020,"Spearfish, South Dakota",train
+1600000US5367000,"Spokane, Washington",train
+1600000US2965126,"St. Peters, Missouri",train
+1600000US4874144,"Tyler, Texas",train
+1600000US3149950,"Valentine, Nebraska",train
+1600000US4980090,"Vernal, Utah",train
+1600000US3678608,"Watertown, New York",train
+1600000US3775000,"Winston-Salem, North Carolina",train

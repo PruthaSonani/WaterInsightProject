@@ -1,0 +1,23 @@
+{
+  "approach": "A",
+  "target": "log_lpcd",
+  "features": [
+    "temp_mean_c",
+    "precip_mm",
+    "month_sin",
+    "month_cos"
+  ],
+  "selected_model": "Gradient Boosting",
+  "tuned_params": {
+    "Gradient Boosting": {
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 300,
+      "learning_rate": 0.03
+    },
+    "Random Forest": {
+      "min_samples_leaf": 40,
+      "max_features": 0.5
+    }
+  },
+  "selection_rule": "lowest grouped-CV per-capita MAE; within 1% prefer monotone Gradient Boosting"
+}
